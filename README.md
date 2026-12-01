@@ -126,19 +126,19 @@ Each `docker run` publishes only the one port its container uses.
 
 Browsing to `http://localhost:5001` shows the LowCloud server welcome page.
 
-![LowCloud server in the browser at localhost:5001](screenshots/Server_Running.jpg)
+![LowCloud server in the browser at localhost:5001](images/Server_Running.jpg)
 
 ### Server container logs
 
 The Docker Desktop Logs tab shows Flask serving `server.py` on all addresses, port 5001.
 
-![lowcloud-server container logs](screenshots/Server_Docker_Running.jpg)
+![lowcloud-server container logs](images/Server_Docker_Running.jpg)
 
 ### Client container logs
 
 The Logs tab shows Flask serving `client.py` on all addresses, port 5000.
 
-![lowcloud-client container logs](screenshots/Client_Server_Running.jpg)
+![lowcloud-client container logs](images/Client_Server_Running.jpg)
 
 The "development server" warning in both logs is expected. Flask's built-in server is fine for this exercise.
 
